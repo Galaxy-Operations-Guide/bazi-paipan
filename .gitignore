@@ -1,0 +1,23 @@
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.dart_tool/
+.flutter/
+build/
+ios/.symlinks/
+ios/Pods/
+ios/Podfile.lock
+
+# macOS
+.DS_Store
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Test
+test/
